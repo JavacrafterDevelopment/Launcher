@@ -185,6 +185,21 @@ pub const CATALOG: &[AppInfo] = &[
         category: Category::Apps,
         bat: None,
     },
+    AppInfo {
+        id: "replayo",
+        name: "Replayo",
+        folder: None,
+        repo: "JavacrafterDevelopment/Replayo",
+        tagline: "Game clipping and recording with instant replay, separate audio tracks and a built-in FilmCraft editor.",
+        icon: Some(include_bytes!("../assets/replayo.png")),
+        // Its releases also carry an MSI; the launcher installs the portable
+        // Replayo-windows-x64.zip, which keeps its settings and clips in data\.
+        platforms: &["Windows"],
+        stop: Stop::CloseWindows,
+        source: Source::Own,
+        category: Category::Apps,
+        bat: None,
+    },
 ];
 
 /// How long to wait for an app to quit when asked before ending it outright.
@@ -369,6 +384,7 @@ fn app_colors(id: &str) -> (&'static str, &'static str, &'static str) {
         "kittyconnect" => ("#2d81ff", "#1659c4", "#74aaff"),
         "inkcognito" => ("#8b5cf6", "#6a3fd6", "#b69cff"),
         "craftbackup" => ("#64748b", "#475569", "#94a3b8"),
+        "replayo" => ("#6366f1", "#4547c9", "#a0a3ff"),
         other => {
             const PALETTE: &[(&str, &str, &str)] = &[
                 ("#2d81ff", "#1659c4", "#74aaff"),
@@ -1339,6 +1355,16 @@ mod tests {
     }
 
     #[test]
+    fn replayo_is_a_windows_app_from_its_own_releases() {
+        let a = CATALOG.iter().find(|a| a.id == "replayo").unwrap();
+        assert_eq!(a.category.id(), "apps");
+        assert!(matches!(a.source, Source::Own));
+        assert_eq!(a.platforms, &["Windows"]);
+        let t = Target::app(a.repo, a.folder());
+        assert!(t.dir().ends_with(std::path::Path::new(APPS_DIR).join("Replayo")), "{}", t.dir().display());
+    }
+
+    #[test]
     fn every_other_app_is_in_a_folder_named_after_it_and_no_two_share_one() {
         for a in CATALOG.iter().filter(|a| a.folder.is_none()) {
             assert_eq!(a.folder(), a.name);
@@ -1351,7 +1377,7 @@ mod tests {
 
     #[test]
     fn javacrafter_apps_have_embedded_png_icons() {
-        for id in ["lighthouse", "screenshotapp", "rustwinutil", "kittyconnect", "inkcognito"] {
+        for id in ["lighthouse", "screenshotapp", "rustwinutil", "kittyconnect", "inkcognito", "replayo"] {
             let app = CATALOG.iter().find(|a| a.id == id).unwrap();
             let bytes = app.icon.unwrap_or_else(|| panic!("{id} should have an embedded icon"));
             assert!(bytes.starts_with(b"\x89PNG\r\n\x1a\n"), "{id} icon should be a valid PNG");
