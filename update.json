@@ -2,40 +2,40 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "version": "0.3.23",
-      "published": "2026-11-28T10:12:34Z",
-      "notes": "## What's Changed\n* v0.3.23: Version in Settings header, add CraftBackup, remove TempCraftBackup & Temporary Apps tab, Apple Silicon-only Mac build, PR CI by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/10\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.22...v0.3.23",
-      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.23",
+      "version": "0.3.24",
+      "published": "2026-12-24T04:34:34Z",
+      "notes": "## What's Changed\n* v0.3.24: Add portable Replayo to the launcher by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/11\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.23...v0.3.24",
+      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.24",
       "package": {
-        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.23/Launcher-windows-x64.zip",
-        "size": 1540136,
-        "sha256": "179e3eb511e0d67d0453a60e7bd38d1c8136c0c21184df28ef36787e966da50e"
+        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.24/Launcher-windows-x64.zip",
+        "size": 1577015,
+        "sha256": "701d73ce046d6107fc9b900d3ca8b545fd1a62e836a56d0d3b5dfaa9232625dd"
       },
       "exe": "Launcher.exe",
       "files": [
         {
           "path": "Launcher.exe",
-          "size": 2553344,
-          "sha256": "2ad1d6d0b6eb7a854c754f766584612c453ebceefbfd84c075cb9a48cf861011"
+          "size": 2589696,
+          "sha256": "0c2bc3b0530c0ba2f9ab6027f06b6ed148553fe6af917927c0a244e985740569"
         }
       ]
     },
     "stable": {
-      "version": "0.3.23",
-      "published": "2026-11-28T10:12:34Z",
-      "notes": "## What's Changed\n* v0.3.23: Version in Settings header, add CraftBackup, remove TempCraftBackup & Temporary Apps tab, Apple Silicon-only Mac build, PR CI by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/10\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.22...v0.3.23",
-      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.23",
+      "version": "0.3.24",
+      "published": "2026-12-24T04:34:34Z",
+      "notes": "## What's Changed\n* v0.3.24: Add portable Replayo to the launcher by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/11\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.23...v0.3.24",
+      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.24",
       "package": {
-        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.23/Launcher-windows-x64.zip",
-        "size": 1540136,
-        "sha256": "179e3eb511e0d67d0453a60e7bd38d1c8136c0c21184df28ef36787e966da50e"
+        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.24/Launcher-windows-x64.zip",
+        "size": 1577015,
+        "sha256": "701d73ce046d6107fc9b900d3ca8b545fd1a62e836a56d0d3b5dfaa9232625dd"
       },
       "exe": "Launcher.exe",
       "files": [
         {
           "path": "Launcher.exe",
-          "size": 2553344,
-          "sha256": "2ad1d6d0b6eb7a854c754f766584612c453ebceefbfd84c075cb9a48cf861011"
+          "size": 2589696,
+          "sha256": "0c2bc3b0530c0ba2f9ab6027f06b6ed148553fe6af917927c0a244e985740569"
         }
       ]
     }

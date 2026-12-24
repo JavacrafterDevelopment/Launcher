@@ -2,26 +2,26 @@
   "schema": 1,
   "channels": {
     "beta": {
-      "version": "0.3.23",
-      "published": "2026-11-28T10:12:34Z",
-      "notes": "## What's Changed\n* v0.3.23: Version in Settings header, add CraftBackup, remove TempCraftBackup & Temporary Apps tab, Apple Silicon-only Mac build, PR CI by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/10\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.22...v0.3.23",
-      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.23",
+      "version": "0.3.24",
+      "published": "2026-12-24T04:34:34Z",
+      "notes": "## What's Changed\n* v0.3.24: Add portable Replayo to the launcher by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/11\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.23...v0.3.24",
+      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.24",
       "package": {
-        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.23/Launcher-macos.zip",
-        "size": 1671190,
-        "sha256": "2680eb4ed376b0b90fe02704bc90af6d40f78995606fedba44b0228688f68780"
+        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.24/Launcher-macos.zip",
+        "size": 1708046,
+        "sha256": "aa610ec2930a671288cb25da88a0692b30d84d298a91b88059a681dc0e61e1af"
       },
       "exe": "Launcher.app/Contents/MacOS/Launcher",
       "files": [
         {
           "path": "Launcher.app/Contents/Info.plist",
           "size": 928,
-          "sha256": "76da6d9284cf09f89459bf50440414d58b2614aa1dca9a0d134c2eef92d6052f"
+          "sha256": "a1bfd01e8994723869c7c96d18ea334f8df2d21bbea44e6681f8938a8e3d390e"
         },
         {
           "path": "Launcher.app/Contents/MacOS/Launcher",
-          "size": 2741344,
-          "sha256": "7af6ca396eee821f9b1d9ba505e675cc5d43809e6acda6dab9f829e2f6b341af"
+          "size": 2790608,
+          "sha256": "74706a1d4447eff9ae77fb7a9a8183ce6ac605b942309bb58155c788010cd3d7"
         },
         {
           "path": "Launcher.app/Contents/Resources/launcher.icns",
@@ -36,26 +36,26 @@
       ]
     },
     "stable": {
-      "version": "0.3.23",
-      "published": "2026-11-28T10:12:34Z",
-      "notes": "## What's Changed\n* v0.3.23: Version in Settings header, add CraftBackup, remove TempCraftBackup & Temporary Apps tab, Apple Silicon-only Mac build, PR CI by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/10\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.22...v0.3.23",
-      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.23",
+      "version": "0.3.24",
+      "published": "2026-12-24T04:34:34Z",
+      "notes": "## What's Changed\n* v0.3.24: Add portable Replayo to the launcher by @JavacrafterDevelopment in https://github.com/JavacrafterDevelopment/Launcher/pull/11\n\n\n**Full Changelog**: https://github.com/JavacrafterDevelopment/Launcher/compare/v0.3.23...v0.3.24",
+      "page": "https://github.com/JavacrafterDevelopment/Launcher/releases/tag/v0.3.24",
       "package": {
-        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.23/Launcher-macos.zip",
-        "size": 1671190,
-        "sha256": "2680eb4ed376b0b90fe02704bc90af6d40f78995606fedba44b0228688f68780"
+        "url": "https://github.com/JavacrafterDevelopment/Launcher/releases/download/v0.3.24/Launcher-macos.zip",
+        "size": 1708046,
+        "sha256": "aa610ec2930a671288cb25da88a0692b30d84d298a91b88059a681dc0e61e1af"
       },
       "exe": "Launcher.app/Contents/MacOS/Launcher",
       "files": [
         {
           "path": "Launcher.app/Contents/Info.plist",
           "size": 928,
-          "sha256": "76da6d9284cf09f89459bf50440414d58b2614aa1dca9a0d134c2eef92d6052f"
+          "sha256": "a1bfd01e8994723869c7c96d18ea334f8df2d21bbea44e6681f8938a8e3d390e"
         },
         {
           "path": "Launcher.app/Contents/MacOS/Launcher",
-          "size": 2741344,
-          "sha256": "7af6ca396eee821f9b1d9ba505e675cc5d43809e6acda6dab9f829e2f6b341af"
+          "size": 2790608,
+          "sha256": "74706a1d4447eff9ae77fb7a9a8183ce6ac605b942309bb58155c788010cd3d7"
         },
         {
           "path": "Launcher.app/Contents/Resources/launcher.icns",
